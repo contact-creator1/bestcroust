@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr" style="background-color:#f2f7ea !important; color-scheme: light !important;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#f2f7ea">
+<title>Best Crous't — Bourg-Saint-Maurice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#20281a;--green:#4c7a2e;--green-deep:#365c1f;--gold:#d19a3a;--cream:#f2f7ea;--cream-deep:#e5efd6;--white:#fdfdf8;--line:rgba(32,40,26,0.13);}
+  *{margin:0;padding:0;box-sizing:border-box;forced-color-adjust:none;}
+  html{scroll-behavior:smooth;color-scheme:light;}
+  body{background-color:var(--cream) !important;color:var(--ink) !important;font-family:'Nunito',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;color-scheme:light;}
+  a{color:inherit;}
+  .eyebrow{font-weight:700;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--green-deep);white-space:nowrap;}
+  h1,h2,h3{font-family:'Baloo 2',sans-serif;font-weight:700;}
+  header.nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px solid var(--green);}
+  .nav-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0.85rem 1.5rem;gap:1rem;}
+  .brand{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1.4rem;white-space:nowrap;}
+  .brand span{color:var(--green);}
+  nav.links{display:flex;gap:1.1rem;overflow-x:auto;scrollbar-width:none;}
+  nav.links::-webkit-scrollbar{display:none;}
+  nav.links a{font-weight:700;font-size:0.68rem;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;color:#4c5540;white-space:nowrap;}
+  .call-btn{font-weight:700;font-size:0.72rem;letter-spacing:0.04em;text-transform:uppercase;background:var(--green);color:var(--white);padding:0.55rem 0.9rem;text-decoration:none;white-space:nowrap;flex-shrink:0;}
+  .hero{background:var(--cream-deep);padding:4.5rem 1.5rem 4rem;text-align:center;}
+  .hero h1{font-size:clamp(2.8rem,7.5vw,5rem);line-height:1;}
+  .hero h1 span{color:var(--green);}
+  .hero .tagline{font-family:'Baloo 2',sans-serif;font-weight:600;font-style:italic;font-size:1.1rem;color:var(--green-deep);margin-top:0.5rem;}
+  .hero p.sub{font-size:1.02rem;max-width:32rem;margin:1.2rem auto 0;color:#3a4632;}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:0.5rem 1.1rem;justify-content:center;margin-top:1.8rem;font-weight:700;font-size:0.78rem;color:#4c5540;}
+  .hero .meta span.dot::before{content:"·";margin:0 0.55rem;color:var(--gold);}
+  .info-strip{max-width:1180px;margin:0 auto;background:var(--white);display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 16px 36px rgba(32,40,26,0.1);}
+  .info-strip .cell{padding:1.5rem 1.4rem;border-right:1px solid var(--line);}
+  .info-strip .cell:last-child{border-right:none;}
+  .info-strip .cell .eyebrow{display:block;margin-bottom:0.5rem;}
+  .info-strip .cell .val{font-weight:700;font-size:0.92rem;}
+  .info-strip .cell .val small{display:block;font-weight:400;color:#4c5540;font-size:0.78rem;margin-top:0.15rem;}
+  section{max-width:1180px;margin:0 auto;padding:5rem 1.5rem;}
+  .section-head{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:2.4rem;padding-bottom:1.1rem;border-bottom:2px solid var(--ink);}
+  .section-head h2{font-size:clamp(2.2rem,4.2vw,3.2rem);}
+  .subhead{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1.5rem;color:var(--green-deep);margin:2.4rem 0 1rem;}
+  .subhead:first-child{margin-top:0;}
+  .price-table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);}
+  .price-table th{font-family:'Baloo 2',sans-serif;font-size:0.8rem;text-align:left;padding:0.7rem 1rem;background:var(--cream-deep);border-bottom:2px solid var(--ink);}
+  .price-table th.num,.price-table td.num{text-align:right;}
+  .price-table td{padding:0.65rem 1rem;font-size:0.88rem;border-bottom:1px dotted var(--line);}
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5px;background:var(--line);border:1px solid var(--line);}
+  .card{background:var(--white);padding:1.5rem 1.3rem;display:flex;flex-direction:column;gap:0.4rem;}
+  .card .top{display:flex;justify-content:space-between;align-items:baseline;gap:0.8rem;}
+  .card h3{font-family:'Nunito',sans-serif;font-weight:700;font-size:0.98rem;}
+  .card .price{font-weight:700;font-size:0.88rem;color:var(--green-deep);white-space:nowrap;}
+  .card p{font-size:0.82rem;color:#4c5540;}
+  .note{font-size:0.85rem;color:#4c5540;margin-top:1.2rem;border-left:3px solid var(--gold);padding-left:0.9rem;}
+  .kids-band{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--green);padding:1.8rem 1.6rem;}
+  .kids-band h3{color:var(--green-deep);font-size:1.5rem;margin-bottom:0.5rem;}
+  footer{background:var(--cream-deep);color:#3a4632;padding:3.6rem 1.5rem 2.2rem;border-top:3px solid var(--green);}
+  .foot-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.4rem;padding-bottom:2.2rem;border-bottom:1px solid var(--line);}
+  footer h3{color:var(--ink);font-size:1.9rem;margin-bottom:0.8rem;}
+  .foot-links a{display:block;text-decoration:none;font-size:0.9rem;padding:0.3rem 0;color:#3a4632;}
+  .bottom-line{max-width:1180px;margin:1.4rem auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;font-size:0.68rem;color:#7a8570;}
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+  @media (max-width:760px){.info-strip{grid-template-columns:1fr 1fr;}.info-strip .cell:nth-child(2){border-right:none;}.info-strip .cell{border-bottom:1px solid var(--line);}section{padding:3.4rem 1.2rem;}.foot-inner{grid-template-columns:1fr;}.price-table{font-size:0.82rem;}}
+  @media (prefers-reduced-motion: reduce){.reveal{transition:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body style="background-color:#f2f7ea !important; color:#20281a !important;">
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">Best <span>Crous't</span></div>
+    <nav class="links">
+      <a href="#wok">Notre Wok</a>
+      <a href="#riz">Riz Crous't</a>
+      <a href="#tacos">Tacos Montagnards</a>
+      <a href="#wraps">Wraps</a>
+    </nav>
+    <a class="call-btn" href="tel:0479417537">04 79 41 75 37</a>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="eyebrow">Bourg-Saint-Maurice · Fresh & Tasty</span>
+  <h1>Best <span>Crous't</span></h1>
+  <div class="tagline">Love at first bite</div>
+  <p class="sub">Wok thaï, riz Crous't, tacos montagnards et wraps généreux, préparés frais à Bourg-Saint-Maurice.</p>
+  <div class="meta"><span>4,6 · 54 avis</span><span class="dot">167 Av. Maréchal Leclerc</span></div>
+</section>
+
+<div class="info-strip reveal">
+  <div class="cell"><span class="eyebrow">Adresse</span><div class="val">167 Av. Maréchal Leclerc<br><small>73700 Bourg-Saint-Maurice</small></div></div>
+  <div class="cell"><span class="eyebrow">Ambiance</span><div class="val">Fresh & Tasty<br><small>Sur place & à emporter</small></div></div>
+  <div class="cell"><span class="eyebrow">Téléphone</span><div class="val">04 79 41 75 37<br><small>@best_croust</small></div></div>
+  <div class="cell"><span class="eyebrow">Livraison</span><div class="val">BSM : 2 €<br><small>Séez (jusqu'au Malgovert) : 3,50 €</small></div></div>
+</div>
+
+<section id="wok">
+  <div class="section-head reveal"><h2>Notre Wok</h2><span class="eyebrow">Poulet Crous't, poisson, crevette ou bœuf</span></div>
+  <table class="price-table reveal">
+    <tr><th>Plat</th><th class="num">Enfant</th><th class="num">Moyen</th><th class="num">Large</th></tr>
+    <tr><td>Nouilles Thaï</td><td class="num">10 €</td><td class="num">15 €</td><td class="num">19 €</td></tr>
+    <tr><td>Pad Thaï</td><td class="num">10 €</td><td class="num">15 €</td><td class="num">19 €</td></tr>
+    <tr><td>Riz Thaï</td><td class="num">10 €</td><td class="num">15 €</td><td class="num">19 €</td></tr>
+    <tr><td>Curry</td><td class="num">10 €</td><td class="num">15 €</td><td class="num">19 €</td></tr>
+  </table>
+  <p class="note">Poivron, brocoli, oignons, carottes, feuilles de basilic, citron, oignons frits, ciboulette, sauce thaï/sauce wok/sauce curry selon le plat.</p>
+</section>
+
+<section id="riz">
+  <div class="section-head reveal"><h2>Riz Crous't</h2><span class="eyebrow">Riz blanc, sauce secrète</span></div>
+  <table class="price-table reveal">
+    <tr><th>Plat</th><th class="num">Enfant</th><th class="num">Moyen</th><th class="num">Large</th></tr>
+    <tr><td>Riz Poulet Crous't</td><td class="num">10 €</td><td class="num">14 €</td><td class="num">17 €</td></tr>
+    <tr><td>Riz Poisson Crous't</td><td class="num">13 €</td><td class="num">17 €</td><td class="num">20 €</td></tr>
+    <tr><td>Riz Kefta Crous't</td><td class="num">12 €</td><td class="num">16 €</td><td class="num">19 €</td></tr>
+    <tr><td>Riz Cordon Bleu Crous't</td><td class="num">12 €</td><td class="num">16 €</td><td class="num">19 €</td></tr>
+    <tr><td>Riz Crevette Crous't</td><td class="num">13 €</td><td class="num">17 €</td><td class="num">20 €</td></tr>
+    <tr><td>Riz Kebab Crous't</td><td class="num">11 €</td><td class="num">15 €</td><td class="num">19 €</td></tr>
+  </table>
+  <p class="note">Riz blanc, sauce secrète, viande marinée pané maison, oignons frits, ciboulette, sauce thaï (fromage en option selon le plat).</p>
+</section>
+
+<section id="entree">
+  <div class="section-head reveal"><h2>Entrée</h2><span class="eyebrow">Beignets & tenders</span></div>
+  <div class="card-grid reveal">
+    <div class="card"><div class="top"><h3>Beignets de Crevette</h3><span class="price">6–18 €</span></div><p>3 pièces 6 €, 6 pièces 11 €, 10 pièces 18 €.</p></div>
+    <div class="card"><div class="top"><h3>Beignets de Calamars</h3><span class="price">6–18 €</span></div><p>3 pièces 6 €, 6 pièces 11 €, 10 pièces 18 €.</p></div>
+    <div class="card"><div class="top"><h3>Tenders</h3><span class="price">6–18 €</span></div><p>3 pièces 6 €, 6 pièces 11 €, 10 pièces 18 €.</p></div>
+    <div class="card"><div class="top"><h3>Nem Poulet</h3><span class="price">6–18 €</span></div><p>3 pièces 6 €, 6 pièces 11 €, 10 pièces 18 €.</p></div>
+  </div>
+  <p class="note">Boissons : 3 € (Pepsi, Coca, Fanta, Sprite). Tiramisu : 3,50 €. Supplément boeuf/kefta/cordon bleu/poulet/poisson/kebab/œuf : 3 €.</p>
+</section>
+
+<section id="tacos">
+  <div class="section-head reveal"><h2>Tacos Montagnards</h2><span class="eyebrow">Sauce blanche & sauce fromagère au reblochon, frites incluses</span></div>
+  <div class="reveal" style="margin-bottom:1.5rem;">
+    <div class="dish-row" style="display:flex;justify-content:space-between;padding:0.6rem 0;border-bottom:1px dotted var(--line);"><span>1 Viande</span><span style="font-weight:700;">8 €</span></div>
+    <div class="dish-row" style="display:flex;justify-content:space-between;padding:0.6rem 0;border-bottom:1px dotted var(--line);"><span>2 Viandes</span><span style="font-weight:700;">9,50 €</span></div>
+    <div class="dish-row" style="display:flex;justify-content:space-between;padding:0.6rem 0;"><span>3 Viandes</span><span style="font-weight:700;">11 €</span></div>
+  </div>
+  <div class="subhead">1. Viandes</div>
+  <p style="font-size:0.87rem;color:#4c5540;">Viande hachée de bœuf*, Cordon bleu*, Kebab*, Tender poulet*, Falafel — <em>* halal</em></p>
+  <div class="subhead">2. Choix de la Sauce</div>
+  <p style="font-size:0.87rem;color:#4c5540;">Blanche (maison), Algérienne, Poivre, Samouraï, Barbecue, Burger, Harissa, Andalouse, Mayonnaise, Ketchup, Curry, Oignons</p>
+  <div class="subhead">3. Suppléments</div>
+  <div class="card-grid reveal">
+    <div class="card"><div class="top"><h3>Diot</h3><span class="price">+3 €</span></div></div>
+    <div class="card"><div class="top"><h3>Merguez</h3><span class="price">+2 €</span></div></div>
+    <div class="card"><div class="top"><h3>Bacon</h3><span class="price">+2 €</span></div></div>
+    <div class="card"><div class="top"><h3>Avocat</h3><span class="price">+1,50 €</span></div></div>
+    <div class="card"><div class="top"><h3>Miel</h3><span class="price">+1 €</span></div></div>
+    <div class="card"><div class="top"><h3>Oignons frits / Oignons</h3><span class="price">+1 €</span></div></div>
+    <div class="card"><div class="top"><h3>Champignons</h3><span class="price">+1 €</span></div></div>
+    <div class="card"><div class="top"><h3>Cheddar / Roquefort / Reblochon / Tomme de Savoie / Beaufort / Chèvre</h3><span class="price">+1,50 €</span></div></div>
+    <div class="card"><div class="top"><h3>Raclette</h3><span class="price">+1,50 €</span></div></div>
+  </div>
+  <div class="subhead">4. Gratinage</div>
+  <div class="card-grid reveal">
+    <div class="card"><div class="top"><h3>Duo</h3><span class="price">+1 €</span></div><p>Emmental, mozzarella.</p></div>
+    <div class="card"><div class="top"><h3>Provençale</h3><span class="price">+1,50 €</span></div><p>Poivrons, fromage.</p></div>
+    <div class="card"><div class="top"><h3>Montagnard</h3><span class="price">+1,50 €</span></div><p>Raclette, reblochon.</p></div>
+    <div class="card"><div class="top"><h3>Trio</h3><span class="price">+2 €</span></div><p>Bacon, oignons frits, cheddar.</p></div>
+  </div>
+</section>
+
+<section id="wraps">
+  <div class="section-head reveal"><h2>Wraps & Petits +</h2><span class="eyebrow">Base 9 €</span></div>
+  <p style="font-size:0.87rem;color:#4c5540;margin-bottom:1rem;">Contient tomate, salade et sauce blanche + au choix : falafel, tenders poulet, cordon bleu, camembert frits ou oignons ring. +1,50 € si mix de deux ingrédients de base.</p>
+  <div class="card-grid reveal">
+    <div class="card"><div class="top"><h3>Oignons Ring x5</h3><span class="price">5 €</span></div></div>
+    <div class="card"><div class="top"><h3>Mozza Sticks x5</h3><span class="price">5 €</span></div></div>
+    <div class="card"><div class="top"><h3>Frites</h3><span class="price">2,70 €</span></div></div>
+    <div class="card"><div class="top"><h3>Jalapeños x5</h3><span class="price">5 €</span></div></div>
+    <div class="card"><div class="top"><h3>Camemberts Panés x5</h3><span class="price">5 €</span></div></div>
+    <div class="card"><div class="top"><h3>Tenders x3</h3><span class="price">3,80 €</span></div></div>
+  </div>
+
+  <div class="kids-band reveal" style="margin-top:2rem;">
+    <h3>Menu Kids — 9 €</h3>
+    <p style="font-size:0.87rem;color:#3a4632;">Tacos tenders poulet ou 3 tenders (+ petite frites) + compote + boisson.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div><h3>Best Crous't</h3><p>Wok, riz et tacos montagnards à Bourg-Saint-Maurice, 167 Av. Maréchal Leclerc.</p></div>
+    <div class="foot-links"><span class="eyebrow">Explorer</span><a href="#wok">Notre Wok</a><a href="#riz">Riz Crous't</a><a href="#tacos">Tacos Montagnards</a></div>
+    <div class="foot-links"><span class="eyebrow">Contact</span><a href="tel:0479417537">04 79 41 75 37</a><a href="https://www.google.com/maps/search/?api=1&query=167+Av.+Mar%C3%A9chal+Leclerc+73700+Bourg-Saint-Maurice" target="_blank" rel="noopener">Itinéraire</a></div>
+  </div>
+  <div class="bottom-line"><span>Best Crous't — Bourg-Saint-Maurice</span><span>Love at first bite</span></div>
+</footer>
+<script>const obs=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in');});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));</script>
+</body>
+</html>
